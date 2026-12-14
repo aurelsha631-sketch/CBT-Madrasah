@@ -1,0 +1,6 @@
+{
+  "name": "CBT Madrasah — Sistem Ujian Berbasis Komputer",
+  "description": "Aplikasi Web Computer Based Test (CBT) sekolah dan madrasah dengan protokol anti-kecurangan, dukungan rumus LaTeX/KaTeX, manajemen bank soal, dan dashboard proktor lengkap.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

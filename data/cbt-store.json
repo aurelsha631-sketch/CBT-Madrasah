@@ -1,0 +1,436 @@
+{
+  "institution": {
+    "id": "inst-default",
+    "school_name": "SDN PADIKE 3",
+    "logo_url": "/api/uploads/ded559bc-4960-4c9b-98f1-dde1884368d5.jpg",
+    "academic_year": "2026/2027",
+    "exam_event_name": "ASAS II 2026",
+    "default_passing_score": 70,
+    "cheat_audio_enabled": true,
+    "cheat_audio_volume": 80,
+    "selected_class_level": ""
+  },
+  "admin_pin_hash": "28f296c3afbc3130addb5261fa06bdfc:82eda11216bbac76aa3ab4634e3e77d4f4bc7aac9f7771264f70e5dcbbf686622d86da2763232dadb2b6c3c22a5bdd42ba192a2a5a6de6d539c20c27d795cee1",
+  "supabase_config": {
+    "project_url": "https://kaiuqpsvybqxjtpojxzl.supabase.co",
+    "storage_bucket": "cbt-media",
+    "last_tested_at": "2026-12-14T00:12:01.293Z",
+    "last_sync_at": "2026-12-13T23:59:40.835Z",
+    "last_status": "connected",
+    "last_message": "Terhubung ke Supabase (7/7 tabel siap · 3129 ms)."
+  },
+  "exams": [
+    {
+      "id": "exam-matematika-terintegrasi",
+      "title": "Babak Penyisihan — Matematika Terintegrasi",
+      "subject_name": "Matematika Terintegrasi",
+      "duration_minutes": 60,
+      "passing_score": 75,
+      "exam_date": "2026-12-13",
+      "start_time_window": "07:30",
+      "end_time_window": "09:30",
+      "session_label": "Sesi 1 — Pagi",
+      "is_active": true,
+      "randomize_questions": false,
+      "randomize_answers": {
+        "multiple_choice": true,
+        "complex_multiple_choice": true,
+        "matching": true,
+        "true_false": true
+      },
+      "created_at": "2026-12-13T22:17:08.666Z"
+    },
+    {
+      "id": "exam-ipa-terpadu",
+      "title": "Babak Penyisihan — IPA Terpadu (Fisika & Biologi)",
+      "subject_name": "IPA Terpadu",
+      "duration_minutes": 45,
+      "passing_score": 70,
+      "exam_date": "2026-12-13",
+      "start_time_window": "10:00",
+      "end_time_window": "11:30",
+      "session_label": "Sesi 2 — Menjelang Siang",
+      "is_active": true,
+      "randomize_questions": false,
+      "randomize_answers": {
+        "multiple_choice": false,
+        "complex_multiple_choice": false,
+        "matching": true,
+        "true_false": true
+      },
+      "created_at": "2026-12-13T22:17:08.666Z"
+    }
+  ],
+  "participants": [
+    {
+      "id": "part-231d14dd-a26d-4458-8471-84836f01b084",
+      "exam_number": "SDN-PADIKE-3007",
+      "full_name": "DALIA",
+      "class_name": "Kelas 8",
+      "is_active": true,
+      "created_at": "2026-12-14T00:00:44.137Z"
+    },
+    {
+      "id": "part-74ff462f-cf10-4bc1-afee-263636970aaf",
+      "exam_number": "SDN-PDK-0001",
+      "full_name": "ACH. HABIBULLAH",
+      "class_name": "Kealas 6",
+      "is_active": true,
+      "created_at": "2026-12-13T22:21:17.791Z"
+    },
+    {
+      "id": "part-002",
+      "exam_number": "OMI-2026-002",
+      "full_name": "Siti Aisyah Rahmawati",
+      "class_name": "XII IPA 1 — MAN 1 Nusantara",
+      "is_active": true,
+      "created_at": "2026-12-13T22:17:08.666Z"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-math-5",
+      "exam_id": "exam-matematika-terintegrasi",
+      "question_number": 5,
+      "question_type": "multiple_choice",
+      "question_text": "Jika $\\sin \\alpha = \\frac{3}{5}$ untuk sudut lancip $0^\\circ < \\alpha < 90^\\circ$, maka nilai dari $\\cos 2\\alpha = \\cos^2 \\alpha - \\sin^2 \\alpha$ adalah ...",
+      "image_url": null,
+      "option_a": "$\\frac{7}{25}$",
+      "option_b": "$\\frac{9}{25}$",
+      "option_c": "$\\frac{16}{25}$",
+      "option_d": "$\\frac{24}{25}$",
+      "option_e": "$-\\frac{7}{25}$",
+      "option_a_image": null,
+      "option_b_image": null,
+      "option_c_image": null,
+      "option_d_image": null,
+      "option_e_image": null,
+      "correct_answer": "A",
+      "score_weight": 15
+    },
+    {
+      "id": "q-ipa-1",
+      "exam_id": "exam-ipa-terpadu",
+      "question_number": 1,
+      "question_type": "multiple_choice",
+      "question_text": "Perhatikan diagram dispersi cahaya putih melalui prisma kaca sama sisi di bawah ini. Berdasarkan Hukum Snellius $n_1 \\sin \\theta_1 = n_2 \\sin \\theta_2$, mengapa cahaya ungu (violet) mengalami deviasi paling besar dibandingkan cahaya merah?",
+      "image_url": "/src/assets/images/stimulus_physics_optics_1797156161231.jpg",
+      "option_a": "Cahaya ungu memiliki panjang gelombang paling besar sehingga indeks bias kaca paling kecil",
+      "option_b": "Cahaya ungu memiliki frekuensi paling tinggi sehingga indeks bias kaca terhadapnya paling besar",
+      "option_c": "Cahaya merah merambat lebih lambat di dalam kaca dibandingkan cahaya ungu",
+      "option_d": "Sudut puncak prisma hanya membiaskan spektrum berenergi rendah",
+      "option_e": "Kecepatan cahaya merah dan ungu di dalam prisma selalu identik",
+      "option_a_image": null,
+      "option_b_image": null,
+      "option_c_image": null,
+      "option_d_image": null,
+      "option_e_image": null,
+      "correct_answer": "B",
+      "score_weight": 20
+    },
+    {
+      "id": "q-ipa-2",
+      "exam_id": "exam-ipa-terpadu",
+      "question_number": 2,
+      "question_type": "multiple_choice",
+      "question_text": "Amati penampang melintang sel tumbuhan eukariotik berikut. Organel berwarna hijau dengan tumpukan membran tilakoid (grana) yang berperan langsung dalam reaksi fotosintesis $$6\\text{CO}_2 + 6\\text{H}_2\\text{O} \\xrightarrow{\\text{cahaya}} \\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\text{O}_2$$ adalah ...",
+      "image_url": "/src/assets/images/stimulus_biology_cell_1797156166286.jpg",
+      "option_a": "Mitokondria",
+      "option_b": "Badan Golgi",
+      "option_c": "Kloroplas",
+      "option_d": "Retikulum Endoplasma Kasar",
+      "option_e": "Vakuola Sentral",
+      "option_a_image": null,
+      "option_b_image": null,
+      "option_c_image": null,
+      "option_d_image": null,
+      "option_e_image": null,
+      "correct_answer": "C",
+      "score_weight": 20
+    },
+    {
+      "id": "q-ipa-3",
+      "exam_id": "exam-ipa-terpadu",
+      "question_number": 3,
+      "question_type": "multiple_choice",
+      "question_text": "Dalam reaksi fisi nuklir, terdapat defek massa sebesar $\\Delta m = 2 \\times 10^{-3}\\text{ kg}$. Menggunakan persamaan kesetaraan massa-energi Einstein $E = \\Delta m \\cdot c^2$ dengan $c = 3 \\times 10^8\\text{ m/s}$, berapakah energi yang dilepaskan?",
+      "image_url": null,
+      "option_a": "$1,8 \\times 10^{14}\\text{ J}$",
+      "option_b": "$6,0 \\times 10^{13}\\text{ J}$",
+      "option_c": "$9,0 \\times 10^{13}\\text{ J}$",
+      "option_d": "$1,8 \\times 10^{15}\\text{ J}$",
+      "option_e": "$3,6 \\times 10^{14}\\text{ J}$",
+      "option_a_image": null,
+      "option_b_image": null,
+      "option_c_image": null,
+      "option_d_image": null,
+      "option_e_image": null,
+      "correct_answer": "A",
+      "score_weight": 20
+    },
+    {
+      "id": "q-ipa-4",
+      "exam_id": "exam-ipa-terpadu",
+      "question_number": 4,
+      "question_type": "multiple_choice",
+      "question_text": "Sebuah rangkaian listrik terdiri atas tiga resistor identik $R = 6\\,\\Omega$ yang disusun paralel, kemudian dihubungkan dengan sumber tegangan $V = 12\\text{ V}$. Berapakah kuat arus total $I = \\frac{V}{R_{\\text{total}}}$ yang mengalir dari sumber?",
+      "image_url": null,
+      "option_a": "$2\\text{ A}$",
+      "option_b": "$4\\text{ A}$",
+      "option_c": "$6\\text{ A}$",
+      "option_d": "$9\\text{ A}$",
+      "option_e": "$12\\text{ A}$",
+      "option_a_image": null,
+      "option_b_image": null,
+      "option_c_image": null,
+      "option_d_image": null,
+      "option_e_image": null,
+      "correct_answer": "C",
+      "score_weight": 20
+    },
+    {
+      "id": "q-ipa-5",
+      "exam_id": "exam-ipa-terpadu",
+      "question_number": 5,
+      "question_type": "multiple_choice",
+      "question_text": "Pada sistem peredaran darah manusia, pembuluh darah yang membawa darah kaya oksigen ($\\text{O}_2$) dari paru-paru kembali menuju serambi kiri (atrium sinistra) jantung adalah ...",
+      "image_url": null,
+      "option_a": "Arteri pulmonalis",
+      "option_b": "Vena pulmonalis",
+      "option_c": "Vena kava superior",
+      "option_d": "Aorta dorsalis",
+      "option_e": "Arteri koronaria",
+      "option_a_image": null,
+      "option_b_image": null,
+      "option_c_image": null,
+      "option_d_image": null,
+      "option_e_image": null,
+      "correct_answer": "B",
+      "score_weight": 20
+    },
+    {
+      "id": "q-math-complex-1",
+      "exam_id": "exam-matematika-terintegrasi",
+      "question_number": 7,
+      "question_type": "complex_multiple_choice",
+      "question_text": "Diketahui fungsi kuadrat $f(x) = x^2 - 6x + 8$. Pilihlah **semua pernyataan yang benar** mengenai grafik fungsi tersebut (jawaban benar lebih dari satu):",
+      "image_url": null,
+      "option_a": "Grafik memotong sumbu-$x$ di titik $(2, 0)$ dan $(4, 0)$",
+      "option_b": "Sumbu simetri grafik berada pada garis $x = 6$",
+      "option_c": "Titik puncak (minimum) grafik adalah $(3, -1)$",
+      "option_d": "Grafik memotong sumbu-$y$ di titik $(0, 8)$",
+      "option_e": "Grafik terbuka ke bawah karena $a < 0$",
+      "option_a_image": null,
+      "option_b_image": null,
+      "option_c_image": null,
+      "option_d_image": null,
+      "option_e_image": null,
+      "correct_answer": "A",
+      "correct_answers": [
+        "A",
+        "C",
+        "D"
+      ],
+      "score_weight": 15
+    },
+    {
+      "id": "q-math-match-1",
+      "exam_id": "exam-matematika-terintegrasi",
+      "question_number": 8,
+      "question_type": "matching",
+      "question_text": "Pasangkan setiap bentuk ekspresi matematika di kolom kiri dengan nilai atau hasil penyederhanaannya yang tepat di kolom kanan:",
+      "image_url": null,
+      "option_a": "",
+      "option_b": "",
+      "option_c": "",
+      "option_d": "",
+      "option_e": "",
+      "option_a_image": null,
+      "option_b_image": null,
+      "option_c_image": null,
+      "option_d_image": null,
+      "option_e_image": null,
+      "correct_answer": "A",
+      "matching_pairs": [
+        {
+          "id": "mp-1",
+          "left_text": "$\\log_{2}(32)$",
+          "right_text": "$5$"
+        },
+        {
+          "id": "mp-2",
+          "left_text": "$\\frac{d}{dx}(x^3)$",
+          "right_text": "$3x^2$"
+        },
+        {
+          "id": "mp-3",
+          "left_text": "$\\sin(30^\\circ) + \\cos(60^\\circ)$",
+          "right_text": "$1$"
+        },
+        {
+          "id": "mp-4",
+          "left_text": "$\\sqrt{144} - 5$",
+          "right_text": "$7$"
+        }
+      ],
+      "score_weight": 20
+    },
+    {
+      "id": "q-math-tf-1",
+      "exam_id": "exam-matematika-terintegrasi",
+      "question_number": 9,
+      "question_type": "true_false",
+      "question_text": "Tentukan apakah masing-masing pernyataan matematika berikut **Benar** atau **Salah**:",
+      "image_url": null,
+      "option_a": "",
+      "option_b": "",
+      "option_c": "",
+      "option_d": "",
+      "option_e": "",
+      "option_a_image": null,
+      "option_b_image": null,
+      "option_c_image": null,
+      "option_d_image": null,
+      "option_e_image": null,
+      "correct_answer": "A",
+      "true_false_statements": [
+        {
+          "id": "tf-1",
+          "text": "Bilangan prima genap satu-satunya adalah $2$.",
+          "is_true": true
+        },
+        {
+          "id": "tf-2",
+          "text": "Untuk semua bilangan real $x$, berlaku $(x + 2)^2 = x^2 + 4$.",
+          "is_true": false
+        },
+        {
+          "id": "tf-3",
+          "text": "Jumlah besar sudut dalam segitiga pada bidang datar adalah $180^\\circ$.",
+          "is_true": true
+        }
+      ],
+      "score_weight": 15
+    },
+    {
+      "id": "q-ipa-tf-1",
+      "exam_id": "exam-ipa-terpadu",
+      "question_number": 6,
+      "question_type": "true_false",
+      "question_text": "Tentukan kebenaran pernyataan mengenai hukum fisika dan biologi sel berikut ini:",
+      "image_url": null,
+      "option_a": "",
+      "option_b": "",
+      "option_c": "",
+      "option_d": "",
+      "option_e": "",
+      "option_a_image": null,
+      "option_b_image": null,
+      "option_c_image": null,
+      "option_d_image": null,
+      "option_e_image": null,
+      "correct_answer": "A",
+      "true_false_statements": [
+        {
+          "id": "ipa-tf-1",
+          "text": "Hukum II Newton menyatakan bahwa percepatan benda berbanding lurus dengan gaya total ($F = m \\cdot a$).",
+          "is_true": true
+        },
+        {
+          "id": "ipa-tf-2",
+          "text": "Sel hewan memiliki dinding sel kaku dari selulosa seperti sel tumbuhan.",
+          "is_true": false
+        },
+        {
+          "id": "ipa-tf-3",
+          "text": "Mitokondria berfungsi sebagai tempat berlangsungnya respirasi seluler penghasil ATP.",
+          "is_true": true
+        }
+      ],
+      "score_weight": 20
+    },
+    {
+      "id": "q-math-short-1",
+      "exam_id": "exam-matematika-terintegrasi",
+      "question_number": 10,
+      "question_type": "short_answer",
+      "question_text": "Sebuah kubus memiliki panjang rusuk $s = 5\\text{ cm}$. Berapakah volume kubus tersebut dalam satuan $\\text{cm}^3$? (Tuliskan angkanya saja)",
+      "image_url": null,
+      "option_a": "",
+      "option_b": "",
+      "option_c": "",
+      "option_d": "",
+      "option_e": "",
+      "option_a_image": null,
+      "option_b_image": null,
+      "option_c_image": null,
+      "option_d_image": null,
+      "option_e_image": null,
+      "correct_answer": "A",
+      "accepted_answers": [
+        "125",
+        "125 cm3",
+        "125 cm^3"
+      ],
+      "score_weight": 15
+    },
+    {
+      "id": "q-math-essay-1",
+      "exam_id": "exam-matematika-terintegrasi",
+      "question_number": 11,
+      "question_type": "essay",
+      "question_text": "Jelaskan langkah-langkah menentukan nilai diskriminan $D = b^2 - 4ac$ dari persamaan kuadrat $x^2 - 4x + 4 = 0$, serta jelaskan arti nilai diskriminan tersebut terhadap jenis akar-akar persamaannya.",
+      "image_url": null,
+      "option_a": "",
+      "option_b": "",
+      "option_c": "",
+      "option_d": "",
+      "option_e": "",
+      "option_a_image": null,
+      "option_b_image": null,
+      "option_c_image": null,
+      "option_d_image": null,
+      "option_e_image": null,
+      "correct_answer": "A",
+      "essay_rubric": "Skor penuh jika menyebutkan koefisien a=1, b=-4, c=4; menghitung D = (-4)^2 - 4(1)(4) = 16 - 16 = 0; dan menyimpulkan persamaan memiliki dua akar real yang kembar/sama (x = 2).",
+      "essay_keywords": [
+        "diskriminan",
+        "0",
+        "kembar",
+        "real",
+        "sama"
+      ],
+      "score_weight": 20
+    }
+  ],
+  "exam_sessions": [
+    {
+      "id": "sess-4765b4ce-07a2-4930-afb9-a085d7f3984a",
+      "exam_id": "exam-matematika-terintegrasi",
+      "participant_id": "part-231d14dd-a26d-4458-8471-84836f01b084",
+      "start_time": "2026-12-14T00:02:38.793Z",
+      "end_time": null,
+      "remaining_seconds": 3600,
+      "is_completed": false,
+      "violations_count": 0,
+      "violation_logs": [],
+      "flagged_cheating": false,
+      "question_order": [
+        "q-math-1",
+        "q-math-2",
+        "q-math-3",
+        "q-math-4",
+        "q-math-5",
+        "q-math-6",
+        "q-math-complex-1",
+        "q-math-match-1",
+        "q-math-tf-1",
+        "q-math-short-1",
+        "q-math-essay-1"
+      ],
+      "ip_address": "103.160.202.158"
+    }
+  ],
+  "student_answers": [],
+  "exam_results": []
+}
